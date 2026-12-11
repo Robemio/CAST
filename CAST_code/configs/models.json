@@ -1,0 +1,7 @@
+{
+  "ds-r1-qwen-1.5b": {"model_id": "deepseek-ai/DeepSeek-R1-Distill-Qwen-1.5B", "hidden_size": 1536, "checkpoint": "Regressor_DS1.5B.pth", "qf_percent": 30.0},
+  "ds-r1-qwen-7b": {"model_id": "deepseek-ai/DeepSeek-R1-Distill-Qwen-7B", "hidden_size": 3584, "checkpoint": "Regressor_DS7B.pth", "qf_percent": 5.0},
+  "ds-r1-qwen-14b": {"model_id": "deepseek-ai/DeepSeek-R1-Distill-Qwen-14B", "hidden_size": 5120, "checkpoint": "Regressor_DS14B.pth", "qf_percent": 20.0},
+  "qwen3-4b-thinking": {"model_id": "Qwen/Qwen3-4B-Thinking-2507", "hidden_size": 2560, "checkpoint": "Regressor_Qwen3-4B-Thinking-2507.pth", "qf_percent": 20.0},
+  "skywork-or1-7b": {"model_id": "Skywork/Skywork-OR1-7B-Preview", "hidden_size": 3584, "checkpoint": "Regressor_SW7B.pth", "qf_percent": 1.0}
+}
