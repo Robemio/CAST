@@ -5,7 +5,7 @@ type: software
 license: MIT
 version: 1.0.0
 date-released: "2026-12-12"
-repository-code: "https://github.com/REPLACE-WITH-ORG/CAST"
+repository-code: "https://github.com/Robemio/CAST"
 authors:
   - name: "Authors of AAAI27_CAST: Calibrating A Single Token to Early Exit CoT Reasoning"
 preferred-citation:

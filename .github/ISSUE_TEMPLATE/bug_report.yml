@@ -1,0 +1,30 @@
+name: Bug report
+description: Report a CAST error or a reproducibility issue.
+title: "[Bug] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        For security issues, see the [security policy](https://github.com/Robemio/CAST/security/policy).
+        Remove credentials, private paths, and unpublished data before posting.
+  - type: textarea
+    id: reproduction
+    attributes:
+      label: Reproduction steps
+      description: Include the CAST stage, command, backbone ID, and a small public or synthetic input if applicable.
+    validations:
+      required: true
+  - type: textarea
+    id: behavior
+    attributes:
+      label: Expected and observed behavior
+      description: Include the relevant part of the traceback, if available.
+    validations:
+      required: true
+  - type: textarea
+    id: environment
+    attributes:
+      label: Environment
+      description: Include the CAST commit, Python, PyTorch, Transformers, OS, and GPU or CPU.
+    validations:
+      required: true

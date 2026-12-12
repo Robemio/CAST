@@ -9,8 +9,8 @@ welcome.
 Please include:
 
 - the command you ran and the stage (`prepare`, `train`, `infer`),
-- the Python, PyTorch and Transformers versions (`pip freeze` output),
-- the full traceback,
+- the Python, PyTorch and Transformers versions,
+- the relevant traceback with credentials and private paths removed,
 - whether you are using a local backbone or a Hugging Face model ID.
 
 Before opening an issue, run:
@@ -31,11 +31,12 @@ python run_cast.py --help
 
 ## Scope
 
-The repository contains code only. Training data, backbone weights and the
-trained regressors referenced in `configs/models.json` are not distributed
-here; please do not add them to a pull request.
+Keep contributions focused on the CAST code, documentation, and small
+synthetic fixtures. Leave training data, model weights, trained regressors,
+and generated experiment artifacts outside pull requests.
 
 ## Security
 
-Never commit credentials, API keys, private paths or internal hostnames.
-Report suspected leaks privately rather than in a public issue.
+Keep credentials, private paths, internal hostnames, and unpublished materials
+out of commits and issue attachments. See the [security policy](SECURITY.md)
+for private reporting.

@@ -1,0 +1,13 @@
+* text=auto eol=lf
+
+*.py    text
+*.md    text
+*.sh    text
+*.json  text
+*.jsonl text
+
+*.pt    binary
+*.pth   binary
+*.npy   binary
+*.pdf   binary
+*.png   binary
